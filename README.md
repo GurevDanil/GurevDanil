@@ -24,6 +24,6 @@
 - **Автоматизация на практике**: скрипт PowerShell для подключения виртуального диска
 
 ## Связаться
-- Telegram:@Arise254
-- VK:https:vk.ru/gurabrat
-- mail:goldpool156@gmail.com
+- Telegram: [@Arise254](https://t.me/Arise254)
+- VK: [vk.ru/gurabrat](https://vk.ru/gurabrat)
+- Почта: goldpool156@gmail.com
